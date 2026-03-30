@@ -4,6 +4,7 @@
 *.fls
 *.log
 *.out
-*.pdf
+
 *.synctex.gz
 deliverables/committee_evaluation_sheet.tex
+__pycache__/
